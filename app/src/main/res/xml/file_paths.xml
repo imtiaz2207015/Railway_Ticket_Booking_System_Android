@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="tickets"
+        path="tickets/" />
+    <files-path
+        name="tickets_files"
+        path="tickets/" />
+</paths>

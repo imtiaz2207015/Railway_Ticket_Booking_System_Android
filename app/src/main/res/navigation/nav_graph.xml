@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Login Fragment -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.railwaymanagementapp.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        
+        <action
+            android:id="@+id/action_login_to_adminLogin"
+            app:destination="@id/adminLoginFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        
+        <action
+            android:id="@+id/action_login_to_dashboard"
+            app:destination="@id/userDashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+    </fragment>
+
+    <!-- Register Fragment -->
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.railwaymanagementapp.ui.auth.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+        
+        <action
+            android:id="@+id/action_register_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Admin Login Fragment -->
+    <fragment
+        android:id="@+id/adminLoginFragment"
+        android:name="com.example.railwaymanagementapp.ui.admin.AdminLoginFragment"
+        android:label="Admin Login"
+        tools:layout="@layout/fragment_admin_login">
+        
+        <action
+            android:id="@+id/action_adminLogin_to_adminDashboard"
+            app:destination="@id/adminDashboardFragment"
+            app:popUpTo="@id/adminLoginFragment"
+            app:popUpToInclusive="true"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out" />
+        
+        <action
+            android:id="@+id/action_adminLogin_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- User Dashboard Fragment -->
+    <fragment
+        android:id="@+id/userDashboardFragment"
+        android:name="com.example.railwaymanagementapp.ui.user.UserDashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_user_dashboard">
+        
+        <action
+            android:id="@+id/action_dashboard_to_seatSelection"
+            app:destination="@id/seatSelectionFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        
+        <action
+            android:id="@+id/action_dashboard_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Seat Selection Fragment -->
+    <fragment
+        android:id="@+id/seatSelectionFragment"
+        android:name="com.example.railwaymanagementapp.ui.user.SeatSelectionFragment"
+        android:label="Select Seats"
+        tools:layout="@layout/fragment_seat_selection">
+        
+        <argument
+            android:name="train"
+            app:argType="com.example.railwaymanagementapp.data.model.Train" />
+        
+        <argument
+            android:name="travelDate"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Admin Dashboard Fragment -->
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.example.railwaymanagementapp.ui.admin.AdminDashboardFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_dashboard">
+        
+        <action
+            android:id="@+id/action_adminDashboard_to_trainSeats"
+            app:destination="@id/trainSeatsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        
+        <action
+            android:id="@+id/action_adminDashboard_to_adminLogin"
+            app:destination="@id/adminLoginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Train Seats View Fragment -->
+    <fragment
+        android:id="@+id/trainSeatsFragment"
+        android:name="com.example.railwaymanagementapp.ui.admin.TrainSeatsFragment"
+        android:label="View Seats"
+        tools:layout="@layout/fragment_train_seats">
+        
+        <argument
+            android:name="train"
+            app:argType="com.example.railwaymanagementapp.data.model.Train" />
+    </fragment>
+
+</navigation>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Railway Management</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Login</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Don\'t have an account? Register</string>
+    <string name="admin_login_link">Admin Login</string>
+    
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="name_hint">Full Name</string>
+    <string name="mobile_hint">Mobile Number</string>
+    <string name="nid_hint">NID Number</string>
+    <string name="register_button">Register</string>
+    <string name="login_link">Already have an account? Login</string>
+    
+    <!-- Dashboard -->
+    <string name="welcome_text">Welcome</string>
+    <string name="search_trains">Search Trains</string>
+    <string name="from_hint">From</string>
+    <string name="to_hint">To</string>
+    <string name="date_hint">Travel Date</string>
+    <string name="search_button">Search Trains</string>
+    <string name="available_trains">Available Trains</string>
+    <string name="no_trains">No trains available</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Seat Selection -->
+    <string name="select_seats">Select Seats</string>
+    <string name="select_class">Select Class</string>
+    <string name="booking_summary">Booking Summary</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    
+    <!-- Admin -->
+    <string name="admin_portal">Admin Portal</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="add_train">Add Train</string>
+    <string name="train_name_hint">Train Name</string>
+    <string name="departure_time_hint">Departure Time</string>
+    <string name="existing_trains">Existing Trains</string>
+    <string name="view_seats">View Seats</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Messages -->
+    <string name="error_fill_fields">Please fill all fields!</string>
+    <string name="error_same_station">Departure and destination cannot be the same!</string>
+    <string name="login_success">Login successful!</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="booking_success">Booking confirmed!</string>
+</resources>
